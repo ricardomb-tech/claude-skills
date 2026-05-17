@@ -1,0 +1,23 @@
+{
+  "skill_name": "electrical-engineer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Hey, I'm building a soil moisture monitoring node for my greenhouse. I have an ESP32, a DHT22 for temperature/humidity, and one of those cheap blue resistive soil moisture sensors from Amazon. I'm powering everything from a 5V USB power bank. The soil sensor output goes directly to GPIO34 on the ESP32. Does this look OK?",
+      "expected_output": "Should flag the resistive soil sensor as a critical issue (will corrode), recommend capacitive alternative. Should flag potential voltage issue if sensor outputs 5V. Should suggest DHT22 upgrade to SHT30/31 for field use. Should mention decoupling caps. Should provide cost-effective alternatives.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I need help calculating the battery life for my LoRa soil sensor. I'm using an ESP32 with deep sleep, a SHT31 sensor, and an SX1276 LoRa module. The node wakes up every 15 minutes, reads the sensor, sends a LoRa packet, then goes back to sleep. I have a 3.7V 3000mAh LiPo battery.",
+      "expected_output": "Should fill in a proper power budget table with realistic current values for ESP32 deep sleep (~10µA), SX1276 TX (~120mA for ~100ms), SHT31 measurement, and LDO quiescent current. Should calculate daily mAh and estimated battery life in days. Should apply temperature derating factor.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I want to connect 5 soil sensors along a 100-meter cable run to a central ESP32 controller in my field. Each sensor has an RS485 output. Can you help me design the RS485 bus? What transceivers should I use and do I need anything special for a 100m run outdoors?",
+      "expected_output": "Should recommend proper RS485 transceiver with ESD protection (e.g. MAX485E or SP3485). Should mention bus termination resistor (120Ω) at both ends. Should address cable type (shielded twisted pair). Should flag lightning ESD protection for long outdoor cable runs. Should cover pull-up/pull-down resistors for bus idle state.",
+      "files": []
+    }
+  ]
+}
