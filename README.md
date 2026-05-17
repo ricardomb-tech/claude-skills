@@ -156,4 +156,4 @@ Aquí van las instrucciones para Claude...
 
 ---
 
-Creado con [Claude Code](https://claude.ai/code) · [@ricardomb-tech](https://github.com/ricardomb-tech)
+[@ricardomb-tech](https://github.com/ricardomb-tech)
